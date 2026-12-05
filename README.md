@@ -1,4 +1,3 @@
-
 <h1 align="center">PaxxMaker</h1>
 
 <p align="center">
@@ -26,9 +25,21 @@ By default everything runs locally on your network – cloud features only if yo
 - Browse files and start prints directly
 - Live camera stream
 
+## PaxxMaker Slicer
+
+- Arrange, rotate, scale and sink models (STL/3MF) on the build plate
+- Paint in multiple colours – with the filaments loaded in your heads
+- Mix colours and create colour gradients over the height
+- Paint supports, set pauses at a chosen height
+- Open finished 3MF projects from Snapmaker Orca or OrcaSlicer – automatically switched to the U1
+- Slicing runs via [PaxxMaker-Connect](https://github.com/DanielR1c/PaxxMaker-Connect) on your computer – it builds the bridge between the app and the slicer workflow
+- Thingiverse is built into the app: browse models and send them straight to your print bed with one tap
+
 ## Notifications
 
-- Push on print finished, cancelled, paused and empty filament – on the U1 with the affected nozzle
+- Push on print finished, cancelled, paused and on faults – on the U1 with the reason (e.g. filament runout, tangled, spaghetti detected) and the affected head
+- Time-sensitive alerts: get through Focus modes such as Sleep – only when you really need to step in
+- Detects automatic refilling: if the U1 switches to a head with the same filament by itself, you get just a normal notification
 - Server push works even with the app closed; local mode stays entirely on your own network
 - Live Activity on the Lock Screen and Dynamic Island
 
@@ -44,13 +55,6 @@ By default everything runs locally on your network – cloud features only if yo
 - Change spools right from the app
 - Per-nozzle tracking – assign a spool to each nozzle, and in multi-colour prints Spoolman deducts from the right spool the moment the nozzle changes
 - SpoolLink: the assignment follows the spool's RFID tag – even when moved to another nozzle
-
-
-## PaxxMaker Slicer
-
-- Open the STL on your phone, place it on the build plate, scale it and paint faces for the individual heads. [PaxxMaker-Connect](https://github.com/DanielR1c/PaxxMaker-Connect) builds the bridge between the app and the slicer workflow.
-- Thingiverse is now built into the app: browse models and send them straight to your print bed with one tap.
-
 
 ## Multiple printers
 
@@ -77,7 +81,7 @@ By default everything runs locally on your network – cloud features only if yo
 
 
 
-> Note: This app requires the paxx12 custom firmware for the U1 or a Klipper-based printer. Auto Shutdown and cost tracking require a smart plug. Use at your own risk.
+> Note: This app requires the paxx12 custom firmware for the U1 or a Klipper-based printer. Auto Shutdown and cost tracking require a smart plug. The slicer requires PaxxMaker-Connect on a Mac or PC. Use at your own risk.
 
 PaxxMaker is a passion project I develop in my spare time. If you like the app and want to support its development, a donation is very much appreciated – thank you!
 
